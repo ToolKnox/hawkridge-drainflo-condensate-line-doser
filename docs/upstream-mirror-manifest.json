@@ -1,0 +1,284 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/criterion67/drainflo",
+ "commit": "be93ab7e57fcdf90148f4f5973692abd0e730e0d",
+ "tree": "fbbe4205172405e196bbb93eed1826ab1bb67612",
+ "commit_date": "2026-09-19T22:43:41Z",
+ "files": [
+  {
+   "path": ".gitignore",
+   "bytes": 24,
+   "git_blob_sha": "6c851232db2b82d49840564e17b2d9548a5f8a9d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "58c8ae63825635fe85125b45b16b240395605ea8ca049fb360bf58d6b100da6e"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1080,
+   "git_blob_sha": "6395e6edcb13d078b84c48ebdfbd22d91b861cdf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f08edf0c4d9a42adec0959200a8c5982d979575ed35587f91445244db209be22"
+  },
+  {
+   "path": "README.md",
+   "bytes": 7504,
+   "git_blob_sha": "7940f0d2096c0099af7ee231f3b2f0a44191c694",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6a6f2c917614e104d7652b10b6ddaeb76cb22ae153e6d054a36d8464cd896eee"
+  },
+  {
+   "path": "cad/DrainFlo_Badge_drop_A_full_tagline.step",
+   "bytes": 2483015,
+   "git_blob_sha": "c4c20c6de1c9236880dd4c01bfad632df428b33a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "32c6f6ccd3bbc3d68e4c78f5c653e34dfda18fe902af5448040644c578b3ab0c"
+  },
+  {
+   "path": "cad/Vinegar_Doser_Box_80x80x53.step",
+   "bytes": 261058,
+   "git_blob_sha": "fd20e4d2154f5ee4f2cb286d8c62df886f25d1af",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "09b4992225bbaa560ac0147e72885527891966b2d0f021d7d87701364987502d"
+  },
+  {
+   "path": "cad/Vinegar_Doser_Box_80x80x53.stl",
+   "bytes": 1290084,
+   "git_blob_sha": "b47f9348e92f6eedb677a61a058b3673f144de7c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "adf6f0fd54ed75a58c19dc12b67306f081378c4548b6d674646e97fdd8549708"
+  },
+  {
+   "path": "cad/Vinegar_Doser_Lid_pump_mount.step",
+   "bytes": 302213,
+   "git_blob_sha": "8991480e7bd34aaf8824bc85b3430c722d8cc591",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ebeb504b7d9c78c55c7156979684eb023ae25cfaa3f90fe6ce0fe01d6b4212e7"
+  },
+  {
+   "path": "cad/Vinegar_Doser_Lid_pump_mount.stl",
+   "bytes": 479884,
+   "git_blob_sha": "9b3bd2fe792fb3b59a398bd00d15f5ddb1e1a7e3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "92bda09b5d83c90e87b76f06e43b1ddd0e76ec251cf06c6d2b969e657b6ced34"
+  },
+  {
+   "path": "docs/01-overview.md",
+   "bytes": 4181,
+   "git_blob_sha": "3b6deb6db702667a62dd8e074a53ebaa26cce866",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "88e49fa572a25d13693d3257186f443b513f296f4655871e3bee81b68be586c3"
+  },
+  {
+   "path": "docs/02-bill-of-materials.md",
+   "bytes": 7574,
+   "git_blob_sha": "717d28e2a6fa6313b79196ae805fb97655d4a3a6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b9742f20c8c5ec5936d529ed35a62488cc8a9cfcff7826a65b9844e996827de1"
+  },
+  {
+   "path": "docs/03-enclosure.md",
+   "bytes": 4107,
+   "git_blob_sha": "e0dbe17f72fa551b2ea4bf4211574bf7db4850a6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "83b10c1abd92b7af73768b668b713392fe6802b20b33e36fa1e2ec3d4a44934e"
+  },
+  {
+   "path": "docs/04-plumbing.md",
+   "bytes": 4394,
+   "git_blob_sha": "82990ec2e690ffc97300fdd639f834f4ba21cafc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b993ba94f1ce43da4668162688abf7e085f1ab4b0df1c3a41edcefcd5dafffd"
+  },
+  {
+   "path": "docs/05-wiring.md",
+   "bytes": 2504,
+   "git_blob_sha": "ea22f33daef931a19f512f1ae9f407c8abfc1073",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "19d4ad6d5e227f83bb0ce1244812aa16001bf7eed3146924876244627149fc62"
+  },
+  {
+   "path": "docs/06-home-assistant.md",
+   "bytes": 6154,
+   "git_blob_sha": "c3e34c991b65266761bfe1fb2523d2b095b8fd0c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2435f315885bd7c29de6a7002b6ef817606c2927d075a8066088be2d6ff60ebe"
+  },
+  {
+   "path": "docs/07-calibration.md",
+   "bytes": 3929,
+   "git_blob_sha": "53544762071fc7bcac3d9bbe5eac69118d88f950",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e9425d85a162a2b1cc5e72ac291b179a7e8198ae3bf0bf5cdbc2aa3ddaa949a8"
+  },
+  {
+   "path": "docs/08-safety.md",
+   "bytes": 5543,
+   "git_blob_sha": "03a4833dc50a38aea44b7f7b0c92dabd59319074",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b1b0c3cd9cd63062318a809f504f0557db5514bd27e096f2332e9b0fa5684210"
+  },
+  {
+   "path": "docs/09-troubleshooting.md",
+   "bytes": 5106,
+   "git_blob_sha": "0e24e08fdf4b0df3d2ab6fe779bb0438a00155fb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "33e9d2685aeb381653256483a34bbd9ed131bffdefee484d5d8808e437524b2f"
+  },
+  {
+   "path": "docs/10-esphome.md",
+   "bytes": 5358,
+   "git_blob_sha": "8d8ded206638441b33bbb3659799075c8d49b5f0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ac0a2940df09dc19e6e641c34d568ef1bde5f34062ed5273c7209b48cb2a31fd"
+  },
+  {
+   "path": "docs/11-shelly-setup.md",
+   "bytes": 6559,
+   "git_blob_sha": "c5c53d24d9b783be9314d169d9784df3ba1c70fb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d57aba986cfd81aba9a93ff372e416020857b15cfa523d1466b59e6b0acb7c86"
+  },
+  {
+   "path": "esphome/drainflo-personal.yaml",
+   "bytes": 2993,
+   "git_blob_sha": "d672dc14fb9b6f333f7e65197b95d69ee4d28391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d046ce11526d2da123f6f72abd636e5a681214b991a9dcbe25848f95816cc471"
+  },
+  {
+   "path": "esphome/drainflo.yaml",
+   "bytes": 3978,
+   "git_blob_sha": "f8a3f23782aae898cbe4b0dde74cbb67df599a60",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dc550782b103de0a23250f431cdd5e6d1d659f8bb3ff7e39124adb529d5f0e17"
+  },
+  {
+   "path": "homeassistant/packages/drainflo.yaml",
+   "bytes": 25337,
+   "git_blob_sha": "265bc1221d3acb4b31add1817b3781b692741a33",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bdb7d0690875bdbcb417c415b086917d1c43a138b4134140179eed7edb582cf3"
+  },
+  {
+   "path": "images/00-parts-laid-out.jpg",
+   "bytes": 2384209,
+   "git_blob_sha": "ae432e63f1c1baa15234293afefb1baee50cdf6f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f2591f23326ef2c8f4c84ad53da3eeedcfecc4c20086281ccf8377594e4b928d"
+  },
+  {
+   "path": "images/00b-bench-setup.jpg",
+   "bytes": 2863521,
+   "git_blob_sha": "907ffedf42fb5efc78c93b3b007ec231470fd397",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1ca9e046bb34f63911aefc592d89281d2a6a6563d2f889929d2a3fd916010f81"
+  },
+  {
+   "path": "images/01-pump-mounted-on-lid.jpg",
+   "bytes": 1815352,
+   "git_blob_sha": "2ab45d21af389925da872c96655d61951c91306c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3ce13e42c0150608b826394ae75a03528816936ba25ea2a28aaf0a1466f224af"
+  },
+  {
+   "path": "images/02-enclosure-wiring.jpg",
+   "bytes": 2035291,
+   "git_blob_sha": "f2994698eea18166718cad1306be69422175520b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "39f40981cf427c62503fa4d3d758393baacb87dfc8f346c630fc4593bba550fa"
+  },
+  {
+   "path": "images/03-relay-and-junctions.jpg",
+   "bytes": 2136768,
+   "git_blob_sha": "ba3af1d17de55e4bfbd63d68efeb4434ae530f13",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "db8eec33c43207b1e969f8e49a4ac24707666df4b2f106ea4ab4a696d54b6796"
+  },
+  {
+   "path": "images/04-enclosure-finished.jpg",
+   "bytes": 1647062,
+   "git_blob_sha": "62e4c5793e0ca13a86384e429ef0d2cc7bb71c1d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a360a815e0d8a6780f5472404cb8e6775d019cad0b921a7c6b135835d9d2c18f"
+  },
+  {
+   "path": "images/05-cleanout-injection-point.jpg",
+   "bytes": 2672199,
+   "git_blob_sha": "3f6dbb8e33759dd720c751fe1cfb5a1676280ce0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a5c9667179220c97ac05d39da7fd524c066e864a68039a954cd01de49cb2f8f4"
+  },
+  {
+   "path": "images/06-jug-cap-tubing-and-vent.jpg",
+   "bytes": 1417236,
+   "git_blob_sha": "681433ec59e2294ec21a40c90240d23c217a38c9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "88f76aa4bb5cbef6dd40070f6f26cd0094c1a89489c8e5728412d092418bdc53"
+  },
+  {
+   "path": "images/07-jug-in-containment-bucket.jpg",
+   "bytes": 1652293,
+   "git_blob_sha": "4e8df1aee02cce74bb41597c0add2e48e4c25d7d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dda48d5591977fb28cc0bb7e220de0d3edec970bd37a78abec2c6d0532fb799e"
+  },
+  {
+   "path": "images/08-leak-sensor-in-bucket.jpg",
+   "bytes": 699167,
+   "git_blob_sha": "ed0701cc8ea4e359d6d95c24a7a8ec340b83125d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eb6e0e05eaf530a8c259117bec0da82e1007bc21849e3832094acb6003b9e98e"
+  },
+  {
+   "path": "images/09-installed-at-air-handler.jpg",
+   "bytes": 2653128,
+   "git_blob_sha": "2b852fc6b3dca2ec624c91d5b2beb0946a5d1c5e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c7b9addf457723cc761b770a66ed332f089f19f8ed39a1775e67bd6ba06c7d13"
+  },
+  {
+   "path": "images/README.md",
+   "bytes": 1690,
+   "git_blob_sha": "509c3fc538f66c1788d1f1d625c6123f058ae6fd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dd96ba10d38697926498ae282b43f4c2224be8f80aa86ef29574aaa932098bd7"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": []
+}
