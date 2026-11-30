@@ -183,6 +183,7 @@ The upstream reference build measured 105 seconds per cup (about 135 mL/min) and
 ## Bill of Material and build guide (PDF)
 
 - **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-drainflo-condensate-line-doser/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=drainflo-condensate-line-doser)
 - [Bill of Material (PDF)](docs/HVAC%20Condensate%20Line%20Vinegar%20Doser%20-%20remix%20of%20DrainFlo%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/HVAC%20Condensate%20Line%20Vinegar%20Doser%20-%20remix%20of%20DrainFlo%20-%20Build%20Guide.pdf)
 
